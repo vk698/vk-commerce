@@ -13,7 +13,7 @@ export default function Home() {
               alt="error"
             />
           </div>
-          <p>Kart</p>
+          <p>Kart...</p>
         </div>
 
         <div className="flex flex-cols w-[24%] h-14 bg-gray-300  border-l-gray rounded-[15px] items-center justify-center ">
